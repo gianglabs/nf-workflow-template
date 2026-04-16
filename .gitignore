@@ -1,18 +1,49 @@
-# Build and Release Folders
-bin-debug/
-bin-release/
-[Oo]bj/
-[Bb]in/
+# Pixi environment
+.pixi/
+pixi.lock
 
-# Other files and folders
-.settings/
+# Data directories
+data/
+reference/
+results/
+results_*/
 
-# Executables
-*.swf
-*.air
-*.ipa
-*.apk
+# Nextflow work and cache
+work/
+.nextflow/
+.nextflow.log*
 
-# Project files, i.e. `.project`, `.actionScriptProperties` and `.flexProperties`
-# should NOT be excluded as they contain compiler settings and other important
-# information for Eclipse / Flash Builder.
+# Logs
+*.log
+!pixi.lock
+pipeline.log
+
+# Intermediate files
+*.bam
+*.bai
+*.vcf
+*.vcf.gz
+*.vcf.idx
+*.table
+*.txt
+*.zip
+*.html
+*.pdf
+*.fq.gz
+*.fastq.gz
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+variantbenchmarking
+benchmark_out
+singularity
+.nf-test
+HG002
